@@ -1,5 +1,7 @@
-import { BackgroundAnimations } from "../Components/Background"
-import { ThemeToggle } from "../Components/ThemeToggle"
+import { BackgroundAnimations } from "@/Components/Background"
+import { Navbar } from "@/Components/Navbar"
+import { ThemeToggle } from "@/Components/ThemeToggle"
+import { MainSection } from "@/Components/MainSection"
 
 export const Home = () => {
     return (
@@ -9,9 +11,11 @@ export const Home = () => {
         {/* Background Effect */}
         <BackgroundAnimations />
         {/* Navbar */}
-
+        <Navbar />
         {/* Main Content */}
-
+        <main>
+                <MainSection />
+        </main>
         {/* Footer */}
     </div>
     )
