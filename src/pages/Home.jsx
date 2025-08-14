@@ -1,3 +1,4 @@
+import { BackgroundAnimations } from "../Components/Background"
 import { ThemeToggle } from "../Components/ThemeToggle"
 
 export const Home = () => {
@@ -6,7 +7,7 @@ export const Home = () => {
         {/* Theme Toggle */}
         <ThemeToggle />
         {/* Background Effect */}
-
+        <BackgroundAnimations />
         {/* Navbar */}
 
         {/* Main Content */}
