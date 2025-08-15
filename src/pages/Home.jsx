@@ -16,9 +16,9 @@ export const Home = () => {
         <Navbar />
         {/* Main Content */}
         <main>
-                <MainSection />
-                <AboutSection />
-                <Skills />
+            <MainSection />
+            <AboutSection />
+            <Skills />
         </main>
         {/* Footer */}
     </div>

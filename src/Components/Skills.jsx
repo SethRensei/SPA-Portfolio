@@ -18,7 +18,7 @@ export const Skills = () => {
         { name: "Git/GitHub", level: 85, category: "tools" },
         { name: "Composer", level: 85, category: "tools" }
     ]
-    const neonColor = ["#ff00cc", "#9966ff", "#ffffff"]
+    const neonColor = ["#ff00cc", "#9966ff", "#fbe5dda4"]
     return (
         <section id="skills"className="py-24 px-4 relative">
             <div className="container mx-auto max-w-3xl">
