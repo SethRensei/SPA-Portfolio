@@ -4,6 +4,8 @@ import { ThemeToggle } from "@/Components/ThemeToggle"
 import { MainSection } from "@/Components/MainSection"
 import { AboutSection } from "@/Components/About"
 import { Skills } from "@/Components/Skills"
+import { Project } from "@/Components/Project"
+import { Contact } from "@/Components/Contact"
 
 export const Home = () => {
     return (
@@ -19,6 +21,8 @@ export const Home = () => {
             <MainSection />
             <AboutSection />
             <Skills />
+            <Project />
+            <Contact />
         </main>
         {/* Footer */}
     </div>
